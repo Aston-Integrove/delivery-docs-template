@@ -1,0 +1,44 @@
+---
+id: stakeholder-map-mermaid
+title: Stakeholder Map (Mermaid)
+phase: analysis-design
+tags: [domain:core, capability:architecture]
+owner: team
+status: Draft
+updated: 2025-09-04
+---
+%% Stakeholder map for OrderTrack with swimlanes and relationships
+flowchart TD
+    subgraph Exec
+        CIO[CIO]
+        CISO[CISO]
+        HeadDigital[Head of Digital]
+    end
+    subgraph Product
+        ProductOwner[Product Owner]
+        UXLead[UX Lead]
+        Marketing[Marketing]
+    end
+    subgraph Tech
+        LeadArchitect[Lead Architect]
+        CAPDevTeam[CAP Dev Team]
+        DevOps[DevOps]
+        QA[QA]
+    end
+    subgraph Ops
+        SupportL2L3[Support L2/L3]
+        IncidentManager[Incident Manager]
+    end
+    CIO -- Influence --> ProductOwner
+    CIO -- Influence --> LeadArchitect
+    CISO -- Influence --> LeadArchitect
+    HeadDigital -- Influence --> ProductOwner
+    HeadDigital -- Influence --> LeadArchitect
+    ProductOwner -- RACI:Go-Live --> DevOps
+    LeadArchitect -- RACI:Go-Live --> DevOps
+    DevOps -- RACI:Go-Live --> SupportL2L3
+    CISO -- RACI:Data Protection --> QA
+    QA -- RACI:Data Protection --> IncidentManager
+    CISO -- RACI:Data Protection --> IncidentManager
+    Marketing -- Informed:Go-Live --> ProductOwner
+    UXLead -- Consulted:Go-Live --> ProductOwner

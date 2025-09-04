@@ -1,0 +1,19 @@
+%% Mermaid API sequence diagram placeholder
+%% docs/04-development/api/sequence.mmd
+---
+id: SEQ-API-ORDERS
+title: Order create flow
+phase: development
+tags: [api, sequence]
+owner: team-api
+updated: 2025-09-04
+---
+sequenceDiagram
+  participant Client
+  participant API
+  participant Service
+  Client->>API: POST /orders
+  API->>Service: createOrder()
+  Service-->>API: OrderId
+  API-->>Client: 201 Created
+

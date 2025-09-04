@@ -1,0 +1,14 @@
+%% Mermaid solution architecture diagram placeholder
+Mermaid:
+graph TD
+  subgraph Web & Mobile
+    Client[SPA / Mobile App]
+  end
+  Client -->|HTTPS| API[OrderTrack API (CAP)]
+  API --> Catalog[Catalog Service]
+  API --> Payment[Payment Gateway]
+  API --> Fulfil[Fulfilment Partner API]
+  API --> HANA[(SAP HANA Cloud)]
+  API -. Events .-> Bus[(Event Bus)]
+  Bus --> Analytics[(Analytics / Reporting)]
+  style API stroke-width:2px

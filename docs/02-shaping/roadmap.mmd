@@ -1,0 +1,29 @@
+
+---
+id: roadmap
+title: Roadmap
+phase: shaping
+tags: [domain:core, capability:architecture]
+owner: team
+status: Draft
+updated: 2025-09-04
+---
+gantt
+	title OrderTrack Roadmap (6 Months)
+	dateFormat  YYYY-MM-DD
+	axisFormat %b %Y
+	excludes weekends
+	section Release 1: MVP Checkout + Payment Auth
+	MVP Checkout         :r1a, 2025-09-08, 30d
+	Payment Auth         :r1b, after r1a, 20d
+	section Release 2: Capture + Notifications + Basic Analytics
+	Capture              :r2a, 2025-10-15, 20d
+	Notifications        :r2b, after r2a, 15d
+	Basic Analytics      :r2c, after r2b, 20d
+	section Release 3: Fulfilment Integration & Hardening
+	Fulfilment Integration :r3a, 2025-11-20, 25d
+	Hardening              :r3b, after r3a, 20d
+	section Milestones
+	Performance Tests    :milestone, m1, 2025-12-15, 0d
+	Pen-Test             :milestone, m2, 2026-01-10, 0d
+	Go-Live              :milestone, m3, 2026-01-15, 0d

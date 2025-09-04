@@ -1,0 +1,10 @@
+---
+id: adr-0001
+title: ADR-0001
+phase: analysis-design
+tags: [domain:core, capability:architecture]
+owner: team
+status: Draft
+updated: 2025-09-04
+---
+<!-- ADR-0001 placeholder -->

@@ -1,0 +1,23 @@
+// .vscode/tasks.json
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "docs:render-mermaid",
+      "type": "shell",
+      "command": "npx mmdc -i docs -o docs/diagrams/mermaid --quiet",
+      "problemMatcher": []
+    },
+    {
+      "label": "docs:lint-markdown",
+      "type": "shell",
+      "command": "npx markdownlint-cli \"**/*.md\" --ignore node_modules",
+      "problemMatcher": []
+    },
+    {
+      "label": "docs:build",
+      "dependsOrder": "sequence",
+      "dependsOn": ["docs:render-mermaid", "docs:lint-markdown"]
+    }
+  ]
+}

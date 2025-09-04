@@ -1,0 +1,47 @@
+# Document index placeholder
+# docs/meta/doc-index.csv
+id,path,title,phase,tags,owner,updated,status,ai_include
+BC-0001,docs/business-case.md,Business Case,strategy,"domain:core",team-product,2025-09-04,draft,Y
+STKH-0001,docs/stakeholder-map.drawio,Stakeholder Map,strategy,"capability:architecture",team-product,2025-09-04,draft,Y
+NAV-0001,docs/_nav.md,Documentation Navigation,strategy,"reference",team-architecture,2025-09-04,draft,Y
+GLOSSARY,docs/_glossary.md,Project Glossary,strategy,"reference",team-architecture,2025-09-04,draft,N
+PERSONAS,docs/_personas.md,Personas,strategy,"reference;ux",team-product,2025-09-04,draft,N
+PK-MASTER-SETUP,docs/_prompt-kit/master-interactive-setup.md,Master Setup Prompt,strategy,"prompt-kit",team-architecture,2025-09-04,approved,Y
+PK-TASK-PROJECT-INIT,docs/_prompt-kit/task-prompts/project-init.md,Project Init Prompt,strategy,"prompt-kit",team-architecture,2025-09-04,approved,Y
+PK-TASK-DOC-TRACKER,docs/_prompt-kit/task-prompts/doc-tracker.md,Doc Tracker Prompt,strategy,"prompt-kit",team-architecture,2025-09-04,approved,Y
+PK-TASK-PHASE-BUSINESS,docs/_prompt-kit/task-prompts/phase-business.md,Business Phase Prompt,strategy,"prompt-kit",team-product,2025-09-04,approved,Y
+PK-TASK-PHASE-SHAPING,docs/_prompt-kit/task-prompts/phase-shaping.md,Shaping Phase Prompt,shaping,"prompt-kit",team-architecture,2025-09-04,approved,Y
+PK-TASK-QUALITY-VALIDATOR,docs/_prompt-kit/task-prompts/quality-validator.md,Quality Validator Prompt,strategy,"prompt-kit",team-architecture,2025-09-04,approved,Y
+PK-SYS-DOC-UPDATER,docs/_prompt-kit/system-prompts/doc-updater.md,Doc Updater System Prompt,strategy,"prompt-kit",team-architecture,2025-09-04,approved,Y
+SCOPE-0001,docs/02-shaping/scope.md,Scope,shaping,"scope",team-product,2025-09-04,draft,N
+SARCH-0001,docs/02-shaping/solution-arch.mmd,Solution Architecture,shaping,"architecture;diagram",team-architecture,2025-09-04,draft,N
+RISK-0001,docs/02-shaping/risks.md,Risk Register,shaping,"risk",team-product,2025-09-04,draft,N
+ROAD-0001,docs/02-shaping/roadmap.mmd,Delivery Roadmap,shaping,"planning;diagram",team-product,2025-09-04,draft,N
+FR-0001,docs/03-analysis-design/functional-requirements.md,Functional Requirements,analysis-design,"requirements",team-product,2025-09-04,draft,N
+NFR-0001,docs/03-analysis-design/nonfunctional-requirements.md,Non-Functional Requirements,analysis-design,"requirements;quality",team-architecture,2025-09-04,draft,N
+SYSARCH-0001,docs/03-analysis-design/system-architecture.mmd,System Architecture,analysis-design,"architecture;diagram",team-architecture,2025-09-04,draft,N
+ERD-0001,docs/03-analysis-design/data/erd.mmd,Entity Relationship Diagram,analysis-design,"data;diagram",team-architecture,2025-09-04,draft,N
+UIWF-0001,docs/03-analysis-design/ui/wireflows.mmd,UI Wireflows,analysis-design,"ux;diagram",team-product,2025-09-04,draft,N
+ADR-0001,docs/03-analysis-design/decisions/ADR-0001-placeholder.md,ADR Template,analysis-design,"decision;architecture",team-architecture,2025-09-04,draft,Y
+DECLOG-0001,docs/03-analysis-design/decisions/decision-log.md,Decision Log,analysis-design,"decision",team-architecture,2025-09-04,draft,Y
+CODESTD-0001,docs/04-development/coding-standards.md,Coding Standards,development,"guideline",team-architecture,2025-09-04,draft,Y
+OPENAPI-0001,docs/04-development/api/openapi.yaml,OpenAPI Specification,development,"api;spec",team-api,2025-09-04,draft,N
+SEQ-API-ORDERS,docs/04-development/api/sequence.mmd,API Sequence Diagram,development,"api;diagram",team-api,2025-09-04,draft,N
+CICD-0001,docs/04-development/devops/ci-cd.mmd,CI/CD Pipeline,development,"devops;diagram",team-devops,2025-09-04,draft,N
+BRANCH-0001,docs/04-development/branching-strategy.md,Branching Strategy,development,"git;guideline",team-architecture,2025-09-04,draft,Y
+INTEG-0001,docs/04-development/integration-guide.md,Integration Guide,development,"integration",team-api,2025-09-04,draft,N
+TEST-STRAT-0001,docs/05-testing/strategy.md,Test Strategy,testing,"qa;strategy",team-qa,2025-09-04,draft,N
+TEST-MAN-0001,docs/05-testing/manual-cases.md,Manual Test Cases,testing,"qa;manual",team-qa,2025-09-04,draft,N
+AUTO-README-0001,docs/05-testing/automation/README.md,Test Automation Overview,testing,"qa;automation",team-qa,2025-09-04,draft,Y
+PERF-PLAN-0001,docs/05-testing/performance/plan.md,Performance Test Plan,testing,"performance",team-qa,2025-09-04,draft,N
+PERF-RES-0001,docs/05-testing/performance/results.md,Performance Test Results,testing,"performance;report",team-qa,2025-09-04,draft,N
+DEPLOY-0001,docs/06-go-live/deployment-guide.md,Deployment Guide,go-live,"runbook;release",team-devops,2025-09-04,draft,N
+RELNOTES-0001,docs/06-go-live/release-notes.md,Release Notes,go-live,"release;changelog",team-product,2025-09-04,draft,N
+CUTOVER-0001,docs/06-go-live/cutover-plan.md,Cutover Plan,go-live,"release;rollback",team-devops,2025-09-04,draft,N
+RUNBOOK-0001,docs/07-ops/runbook.md,Operations Runbook,ops,"ops;runbook",team-ops,2025-09-04,draft,Y
+MON-0001,docs/07-ops/monitoring.mmd,Monitoring & Alerting,ops,"ops;diagram",team-ops,2025-09-04,draft,N
+INC-PLAY-0001,docs/07-ops/incident-playbook.md,Incident Response Playbook,ops,"ops;incident",team-ops,2025-09-04,draft,Y
+PIR-0001,docs/07-ops/post-implementation-report.md,Post-Implementation Report,ops,"ops;report",team-ops,2025-09-04,draft,N
+TAX-0001,docs/meta/taxonomy.yaml,Taxonomy,strategy,"meta",team-architecture,2025-09-04,draft,Y
+AI-INTAKE-0001,docs/meta/ai-intake.md,AI Intake Guide,strategy,"meta;guideline",team-architecture,2025-09-04,draft,Y
+DOCINDEX-0001,docs/meta/doc-index.csv,Documentation Index,strategy,"meta",team-architecture,2025-09-04,approved,Y

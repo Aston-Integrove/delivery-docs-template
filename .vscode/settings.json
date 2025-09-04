@@ -1,0 +1,12 @@
+// .vscode/settings.json
+{
+  "files.exclude": { "**/.DS_Store": true },
+  "editor.rulers": [100],
+  "files.trimTrailingWhitespace": true,
+  "drawio.preferredRenderer": "svg",
+  "markdown-preview-enhanced.mermaidTheme": "neutral",
+  "markdownlint.config": { "MD013": false, "MD033": false },
+  "yaml.schemas": {
+    "https://json.schemastore.org/github-workflow.json": "meta/**/*.yaml"
+  }
+}

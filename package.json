@@ -1,0 +1,20 @@
+{
+  "name": "delivery-docs-3",
+  "version": "1.0.0",
+  "description": "* `_nav.md` – Manual navigation outline (used for AI and human navigation).\r * `_glossary.md` – Key project terms and definitions.\r * `_personas.md` – Stakeholder and end-user personas.\r * `_prompt-kit/` – Prompt snippets and reusable instructions for AI.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@mermaid-js/mermaid-cli": "^11.9.0",
+    "markdownlint-cli": "^0.45.0"
+  }
+}

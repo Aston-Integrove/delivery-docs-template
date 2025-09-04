@@ -1,0 +1,19 @@
+# Taxonomy placeholder
+# docs/meta/taxonomy.yaml
+phase:
+  - shaping
+  - analysis-design
+  - development
+  - testing
+  - go-live
+  - ops
+domain:
+  - core
+  - integration
+  - data
+  - ui
+capability:
+  - devops
+  - security
+  - qa
+  - architecture
